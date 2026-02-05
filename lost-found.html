@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost and Found Items</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .admin-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 1.5rem;
+    }
+    .admin-card {
+      background-color: var(--secondary-color);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    }
+    .admin-card h3 { 
+      color: var(--accent-color); 
+      margin-bottom: 0.5rem; 
+    }
+    .admin-card p { 
+      margin-bottom: 0.5rem; 
+    }
+    .admin-card button {
+      background-color: var(--secondary-color);
+      color: var(--accent-color);
+      border: none;
+      padding: 0.5rem 1rem;
+      margin-right: 0.5rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .admin-card button:hover {
+      background-color: var(--accent-color);
+      color: var(--secondary-color);
+      transform: translateY(-2px);
+    }
+      
+    </style>
+    <script src="lost-found.js" defer></script>
+</head>
+<body class="aside-layout">
+  <aside class="side-nav">
+
+    <h1 class="site-title">Lost & Found <img src="images/logo.png" alt="Shadow logo" class="logo"></h1>
+
+    <nav>
+      <!-- Public links -->
+       <a href="index.html">Home</a>
+      <a href="report.html">Report Item</a>
+      <a href="admin.html">Admin Login</a>
+    </nav>
+  </aside>
+
+  <div class="container" id="itemsContainer"></div>
+</body>
+</html>
